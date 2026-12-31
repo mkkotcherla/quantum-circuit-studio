@@ -13,7 +13,9 @@
 
 | Dark Theme (Bell State) | Light Theme (GHZ State) |
 | :---: | :---: |
-| ![Quantum Circuit Studio Dark Theme](screenshots/screenshot-dark-bell.png) | ![Quantum Circuit Studio Light Theme](screenshots/screenshot-light-ghz.png) |
+| <img width="1792" height="985" alt="Screenshot 2026-12-31 at 3 09 43 PM" src="https://github.com/user-attachments/assets/241b90c6-4492-4506-94d7-383c4c71b026" />
+ |  <img width="1792" height="960" alt="Screenshot 2026-12-31 at 3 08 57 PM" src="https://github.com/user-attachments/assets/4f381590-b846-4bc7-9f6b-d8bb7a765fd0" />
+|
 
 ---
 
