@@ -3,8 +3,8 @@
 
 **A zero-install, browser-based interactive quantum circuit composer and exact complex statevector simulator** — featuring **Dark & Light themes**, live measurement probabilities, complex phase indicators, reduced single-qubit Bloch coordinates, and one-click **Qiskit (Python)** & **OpenQASM 2.0** code export.
 
-- **Live Demo (GitHub Pages):** `https://mkkotcherla.github.io/quantum-circuit-studio/` **
-- **Archive & DOI (Figshare):** `Item Type: Software` — https://doi.org/10.6084/m9.figshare.35527657 **
+- **Live Demo (GitHub Pages):** https://mkkotcherla.github.io/quantum-circuit-studio/ 
+- **Archive & DOI (Figshare):** `Item Type: Software` — https://doi.org/10.6084/m9.figshare.35527657 
 - **License:** MIT License © 2026 Kotcherla Murali Krishna
 
 ---
